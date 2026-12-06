@@ -1,0 +1,1 @@
+next step  : design the TaskManager.h
