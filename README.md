@@ -1,1 +1,1 @@
-next step  : design the TaskManager.h
+next Step : writing the StorageManager.cpp -> file pathChecker -> it only checks the syntax for now .
