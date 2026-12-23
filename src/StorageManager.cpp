@@ -40,16 +40,16 @@ std::vector<Task> StorageManager::load() const {
         if(!inp.is_open()) {
             filesystem::path p(filePath) ;
         
-        if(!filesystem::exists(p) )
-        {
-            cout << "File does not exist! Creating new file: " << endl;
-            ofstream out(p); 
-            if(!out.is_open())  
-                throw runtime_error("Can not create the file!");
-                
-            return vector<Task>(); 
-        }
-        throw runtime_error("Can not open the file!"); 
+            if(!filesystem::exists(p) )
+            {
+                cout << "File does not exist! Creating new file: " << endl;
+                ofstream out(p); 
+                if(!out.is_open())  
+                    throw runtime_error("Can not create the file!");
+                    
+                return vector<Task>(); 
+            }
+            throw runtime_error("Can not open the file!"); 
     }
         
         vector<Task> out; 
