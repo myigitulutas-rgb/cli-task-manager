@@ -61,7 +61,7 @@ std::string Task::toCSV() const{
 
 Task Task::fromCSV( const std::string & CSV ){
     if (!CSVhelper(CSV)) {
-        throw "Invalid CSV format : " + CSV;
+        throw std::invalid_argument ("Invalid CSV format : " + CSV);
     }
 
    std::size_t firstComma = CSV.find(",") ,

@@ -14,7 +14,7 @@ class StorageManager{
 
     // PATH name verifier 
 
-    bool isPATH( const std::string & str);
+    bool isPATH( const std::string & str) const ;
 
     public : 
 
