@@ -27,13 +27,8 @@ bool StorageManager::isPATH ( const std::string & str) const {
 
 
 std::vector<Task> StorageManager::load() const {
-
-
-   
-
-    
-        if(!isPATH(filePath) ) 
-            throw invalid_argument("Invalid Path!");
+        
+        if(!isPATH(filePath) ) throw invalid_argument("Invalid Path!");
 
         ifstream inp;(filePath); 
 
